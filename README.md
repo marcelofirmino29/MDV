@@ -34,6 +34,10 @@ A ilha, facilita a interação social entre alunos e professores, promovendo a c
 A ilha mãe dos ventos, como um ambiente de interação no metaverso educacional, oferece uma experiência de aprendizado imersiva, interativa e personalizada por meio de ferramentas customizáveis quem podem ser programadas de acordo com a demanda necessária. 
 
 
+# Versão web (navegador)
+
+A ilha também roda direto no navegador, no computador e no celular, sem instalar o OpenSim. Veja como abrir, controles, limites e créditos em [`web/README.md`](web/README.md).
+
 # Visão geral
 
 OpenSim é um projeto de código aberto licenciado pela BSD para desenvolver uma plataforma de servidor de mundos virtuais funcional capaz de suportar múltiplos clientes e servidores em uma estrutura de grade heterogênea. OpenSim é escrito em C# e pode ser executado sob o Mono ou os runtimes do Microsoft .NET.
